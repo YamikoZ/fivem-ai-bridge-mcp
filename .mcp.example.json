@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "fivem-esx": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["C:/FXServer/tools/mcp-server/index.mjs"],
+      "env": {
+        "FIVEM_BRIDGE_URL": "http://127.0.0.1:30120/ai_bridge/rpc",
+        "FIVEM_SECRETS_PATH": "C:/FXServer/txData/MyServer/secrets.cfg",
+        "FIVEM_LOG_PATH": "C:/FXServer/txData/default/logs/fxserver.log"
+      }
+    }
+  }
+}
